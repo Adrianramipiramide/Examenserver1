@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuevo Ejemplar</title>
+</head>
+<body>
+<div th:insert="fragments/nav"></div>
+<form action="/nuevoEjemplar" method="post">
+<label>Prenda:</label>
+<input type="text" name="prenda">
+<!-- Escribir el nombre de una prenda -->
+<label>Color:</label>
+<select name="color">
+    <option type="radio" name="color" value="blanco">Blanco</option>
+    <option type="radio" name="color" value="negro">Negro</option>
+</select>
+<label>Talla:</label>
+<select name="talla">
+    <option type="radio" name="talla" value="S">S</option>
+    <option type="radio" name="talla" value="M">M</option>
+    <option type="radio" name="talla" value="L">L</option>
+    <option type="radio" name="talla" value="XL">XL</option>
+</select>
+
+<label>Stock:</label>
+<input type="number" name ="stock" value ="stock" placeholder="Cantidad disponible">
+<button>Guardar Ejemplar</button>
+</form>
+</body>
+</html>

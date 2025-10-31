@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Nueva Prenda</title>
+</head>
+<body>
+<div th:insert="fragments/nav"></div>
+<h2>Nueva Prenda</h2>
+<div>
+<form action="/crearPrenda" method="post">
+
+<label>Marca:</label>
+<input type="text" name="marca">
+    <!-- Escribir el nombre de una prenda -->
+<label>Tipo de Prenda:</label>
+<select name ="tipoPrenda">
+    <option type="radio" name="camiseta" value="camiseta">Camiseta</option>
+    <option type="radio" name="pantalon" value="pantalon">Pantalon</option>
+</select>
+
+<button>Guardar</button>
+
+</form>
+</div>
+</body>
+</html>

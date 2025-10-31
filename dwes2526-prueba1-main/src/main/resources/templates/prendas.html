@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Prendas</title>
+</head>
+<body>
+<div th:insert="fragments/nav"></div>
+
+<table>
+<thead>
+<tr>
+    <td>Marca</td>
+    <td>Tipo de prenda</td>
+    <td>Nº Ejemplares</td>
+    <td>Acciones</td>
+</tr>
+</thead>
+    <tbody>
+    <tr th:each="prendas : ${prendas}">
+        <td th:text="${prendas.marca}"></td>
+        <td th:text="${prendas.tipoPrenda}"></td>
+        <td>1</td>
+        <td><a href="">Ver</a></td>
+    </tr>
+    </tbody>
+
+</table>
+
+</body>
+</html>
